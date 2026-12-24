@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: MARNE problem (not the bots)
+    url: https://marne.io
+    about: Loadouts, progression, stats, connection errors, crashes, the launcher. This repo is only for the bots plugin, so MARNE issues opened here will be closed.
